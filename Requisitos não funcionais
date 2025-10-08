@@ -1,0 +1,8 @@
+Estes requisitos dizem como o sistema se deve comportar, como por exemplo:
+
+  -Deve aguentar 1000 utilizadores ao mesmo tempo.
+  -Deve ter um tempo de resposta inferior a 0.15 ms.
+  -Estar acessivel para todo o tipo de plataformas, seja atraves de um computador, telemovel ou tablet.
+  -O sistema deve ter pelo menos 2 linguagens, Português e Inglês
+  -A interface deve ser clara e transparente, facilitando a interação do utilizador com o sistema.
+
