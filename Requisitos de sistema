@@ -1,0 +1,10 @@
+Nestes requisitos pretende se que o sistema possa interagir com varias tarefas do programa tais como:
+  -Criação de conta:
+  -Autenticação:
+  -Recuperação da palavra-passe:
+  -Editar/Criar o perfil:
+  -Ver eventos:
+  -Inscrever se nos eventos:
+  -Cancelar a inscrição:
+  -Fazer a gestão dos eventos:
+  -Receber/enviar notificações.
